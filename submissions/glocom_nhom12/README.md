@@ -42,3 +42,7 @@ CSV phải là bản OOF gốc đúng thứ tự, có cột ImgName, split, Labe
 - Genuine history (five folds × 30 epochs): `python src/export_tensorboard_history.py --histories src/history --out /private/new-events`. Original per-epoch series are not final TTA metrics. No training is rerun.
 - REFUGE requires organizer-authorized access; local verification command: `python src/verify_authorized_data.py --root /path/to/authorized/REFUGE --out /private/new-data-audit.json` (not run on original crops here; no test access). Cannot reproduce missing crop generator from raw data.
 - Archived OOF clinical calibration diagnostics are descriptive only. The original topic 2.3 segmentation and vCDR prediction endpoints remain incomplete as explained in the addendum; no automatic claim of rubric compliance.
+
+## GlaucoAssist AI — research web demo
+
+[Open deployment guide](deployment/glaucoassist/README.md) · [Download standalone HTML](deployment/glaucoassist/GlaucoAssist_FINAL.html). Offline educational image review and vCDR measurement; F0/Grad-CAM remain locked. No change to scientific results or test data.
