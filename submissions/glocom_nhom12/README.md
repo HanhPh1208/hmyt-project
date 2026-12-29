@@ -29,3 +29,16 @@ python -m pip install -r src/requirements.txt
 python src/evaluate_refuge.py /path/to/authorized_oof_predictions.csv --out aggregate_metrics.json
 ```
 CSV phải là bản OOF gốc đúng thứ tự, có cột ImgName, split, Label và oof_prob; không đưa CSV đó lên GitHub. Script kiểm tra lại số liệu phân loại và baseline từ dự đoán lưu, không tái huấn luyện. Notebook huấn luyện ghi cấu hình gốc; cần ảnh/crop và manifest được phép sử dụng để chạy. Với bản công khai, không phát hành ảnh, mask, checkpoint, dữ liệu từng ảnh hay họ tên đầy đủ của thành viên.
+
+## KT3 bổ sung (nhánh review riêng)
+
+- [Ma trận y văn 13 nghiên cứu](report/literature_matrix.md).
+- [Theo dõi, XAI và các giới hạn chưa giải quyết](report/kt3_reproducibility.md). Các bổ sung không thay đổi kết quả M4 gốc.
+
+## Revision 29/12 — additional verified evidence
+
+- [Datasheet REFUGE](data/datasheet.md), [model card](docs/model_card.md) and [reproduction addendum](report/m4_evidence_audit.md).
+- Archived M4 OOF audit: `python src/audit_archived_oof.py /path/to/authorized_oof_predictions.csv --out /private/new-oof-audit.json` and [aggregate output](src/m4_oof_audit_aggregate.json).
+- Genuine history (five folds × 30 epochs): `python src/export_tensorboard_history.py --histories src/history --out /private/new-events`. Original per-epoch series are not final TTA metrics. No training is rerun.
+- REFUGE requires organizer-authorized access; local verification command: `python src/verify_authorized_data.py --root /path/to/authorized/REFUGE --out /private/new-data-audit.json` (not run on original crops here; no test access). Cannot reproduce missing crop generator from raw data.
+- Archived OOF clinical calibration diagnostics are descriptive only. The original topic 2.3 segmentation and vCDR prediction endpoints remain incomplete as explained in the addendum; no automatic claim of rubric compliance.

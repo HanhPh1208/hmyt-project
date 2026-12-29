@@ -2,6 +2,10 @@
 
 The classifier predicts binary REFUGE labels from prepared RGB fundus crops, fusing ConvNeXt-Tiny and ResNet-RS50 features. Reference-mask vCDR is a separate descriptive analysis (medians 0.4494 and 0.6485 for negative and positive images), not an input, model-generated estimate or validated diagnostic cutoff.
 
+## Literature review
+
+See the [13-study literature matrix](literature_matrix.md) for primary-source quantitative results, anatomical interpretability and comparison limitations.
+
 ## Methods and controls
 
 - REFUGE: 400 Zeiss + 400 Canon images comprise the labelled development set; a further 400 Canon challenge-test images were scored without locally available labels. The unit of analysis is the photograph. Five joint label/source-stratified development folds (seed 42), 640 train / 160 held out per fold, form 800 OOF scores. Patient/eye and near-duplicate separation cannot be certified.
