@@ -44,6 +44,10 @@ The [artifact manifest](../data/m4_artifact_manifest.json) also pins all five re
 
 The 800 labelled development images are split by image ID, stratified by label and camera (five folds of 640 train/160 validation); zero exact ID overlap, every image held out once. **Patient/eye grouping is unavailable and not verified**. Do not claim patient-independent validation from distinct filenames. Crop generation provenance also remains unresolved. 400 additional challenge test images have no usable labels for this analysis; no independent challenge-test metrics are reported. A separate RIM-ONE DL KT2 segmentation experiment and later PPTK F0 study cannot be used to fill missing REFUGE automatic OD/OC segmentation or vCDR metrics.
 
+## Executed checks
+
+[Machine-readable verification record](reproducibility_checks_20261229.json): clean source snapshot at commit 2b4e4a879e584607a555f12a9ca6520a55ac06df; fresh CPU venv with pinned packages, pip check PASS; synthetic fixture PASS; mismatching CSV SHA rejected; exact original 800-row score replay PASS (all five folds match); course validator PASS. Static reviewer: 25 PASS, 4 WARN, 0 FAIL, 5 MANUAL, 6 N/A. The subsequent evidence-only commit adds this record, with no changes to the tested Python source.
+
 ## Status of reproduction levels
 
 | Level | Status |
