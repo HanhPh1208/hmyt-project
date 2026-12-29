@@ -21,6 +21,12 @@
 
 Không xem các chỉ số này là test độc lập: 400 ảnh challenge test không có nhãn để tính điểm trong hồ sơ; chưa xác minh tách theo bệnh nhân/mắt. Không có hiệu chỉnh xác suất, Grad-CAM hoặc ablation từng backbone. Không sử dụng kết quả để chẩn đoán.
 
+## Kiểm chứng tái lập theo góp ý ngày 29/12
+
+- [Hướng dẫn tái lập, SHA Final/KT3, dữ liệu và môi trường](report/reproducibility_20261229.md).
+- Phép thử không cần dữ liệu: `python src/reproduce_m4.py --smoke`. Đối chiếu CSV OOF đã cấp quyền bằng `--oof` (kiểm SHA trước khi đọc).
+- Chỉ tái tính số từ dự đoán lưu, không tuyên bố đã huấn luyện lại hoặc xác nhận test độc lập.
+
 ## Kiểm tra số liệu
 
 Từ thư mục nhóm, tạo môi trường Python rồi chạy:
