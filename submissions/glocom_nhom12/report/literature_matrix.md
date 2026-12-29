@@ -24,4 +24,4 @@ The reviewed evidence separates direct glaucoma classification, anatomical segme
 ## Reference corrections
 - Hemelings et al. (2021): DOI 10.1038/s41598-021-99605-1 corresponds to [PMC8514536](https://pmc.ncbi.nlm.nih.gov/articles/PMC8514536/), not PMC8519914. Both bibliography and the source index have been corrected.
 - Bello et al. (2021), ResNet-RS: [NeurIPS proceedings](https://proceedings.neurips.cc/paper/2021/hash/bef4d169d8bddd17d68303877a3ea945-Abstract.html). No publisher DOI was established, so no invented DOI is supplied.
-- Phene et al. (2019): the complete title and DOI match [PubMed](https://pubmed.ncbi.nlm.nih.gov/31561879/). Crossref returns a shortened title; the automated title mismatch is not a wrong citation. 
+- Phene et al. (2019): the complete title and DOI match [PubMed](https://pubmed.ncbi.nlm.nih.gov/31561879/). Crossref returns a shortened title; the automated title mismatch is not a wrong citation.
