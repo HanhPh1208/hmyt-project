@@ -5,10 +5,10 @@
 
 | Tài liệu | Liên kết |
 |---|---|
-| Báo cáo IEEE (Word) | [Bản cuối dùng trên GitHub](report/ET4248_N12_REFUGE_IEEE_Final.docx) |
+| Báo cáo IEEE (Word) | [Bản cuối dùng trên GitHub](report/ET4248_N12_REFUGE_IEEE_Final.docx), [PDF](report/ET4248_N12_REFUGE_IEEE_Final.pdf) |
 | Tóm tắt báo cáo | [Phương pháp, kết quả và giới hạn](report/bao_cao_final.md) |
 | Phụ lục báo cáo | [TRIPOD+AI, FAIR và PROBAST+AI](report/TRIPOD_AI_FAIR_PROBAST_AI.docx) |
-| Thuyết trình | [Bản PDF 60 slide theo mẫu HUST](slides/N12_REFUGE_HUST.pdf) |
+| Thuyết trình | [Bản PDF 60 slide theo mẫu HUST](slides/N12_REFUGE_HUST.pdf), [PPTX](slides/N12_REFUGE_HUST.pptx) |
 | Poster | [PDF khổ A3](slides/N12_REFUGE_Poster_A3.pdf) |
 | Mã nguồn | [Notebook huấn luyện](src/refuge_hybrid_training.ipynb), [mã kiểm tra OOF](src/evaluate_refuge.py), [kết quả tổng hợp](src/verified_metrics_summary.json) |
 | Dữ liệu | [Cách truy cập REFUGE và giới hạn chia tập](data/README.md) |
@@ -52,3 +52,10 @@ CSV phải là bản OOF gốc đúng thứ tự, có cột ImgName, split, Labe
 ## GlaucoAssist AI — research web demo
 
 [Open deployment guide](deployment/glaucoassist/README.md) · [Download standalone HTML](deployment/glaucoassist/GlaucoAssist_FINAL.html). Offline educational image review and vCDR measurement; F0/Grad-CAM remain locked. No change to scientific results or test data.
+
+## Submission synchronization - 30/12/2026
+
+- Report: 13-page PDF exported directly from the unchanged final DOCX.
+- Slides: 60-slide PPTX and PDF exported directly from the same PPTX. The public fork replaces personal names with member/instructor aliases; the course Drive retains the corresponding named versions. Scientific content and metrics are unchanged.
+- KT3 is independently pinned to [commit 087d5a6c6071ece04ecae570297cd7f655624304](https://github.com/HanhPh1208/hmyt-project/tree/087d5a6c6071ece04ecae570297cd7f655624304/submissions/glocom_nhom12/report/bai_kiem_tra). The four required exam files match the Drive copies by SHA-256. No new KT3 PR or change to the exam commit.
+- No model or evaluation rerun is claimed by this document-only synchronization.
